@@ -23,7 +23,7 @@ const ROW_BASE =
  *
  * Tracks iTunes returned without a `previewUrl` are rendered disabled rather
  * than filtered out, so the numbers down the left match the real album
- * instead of silently renumbering around the gaps.
+ * instead of silently renumbering around the gaps
  */
 export default function TrackList({
   tracks,
@@ -35,7 +35,7 @@ export default function TrackList({
   tracks: Track[];
   activeTrackId: number | null;
   // Only affects the marker on the active row — a caret while it's playing,
-  // pause bars while it isn't. This list never plays anything itself.
+  // pause bars while it isn't. This list never plays anything itself
   isPlaying: boolean;
   onSelect: (track: Track) => void;
   className?: string;
@@ -118,7 +118,7 @@ export default function TrackList({
 
 // Varied per row so the placeholder reads as a list of titles rather than a
 // stack of identical bars. Indexed, not random — a random width would be a
-// different value on every re-render (and differ between server and client).
+// different value on every re-render (and differ between server and client)
 const BAR_WIDTHS = ["72%", "54%", "83%", "61%", "76%", "48%"];
 
 /**
